@@ -27,7 +27,13 @@ This skill removes DaisyUI from a Phoenix project while keeping Tailwind CSS and
 
 ## Step 1: Discover DaisyUI Usage
 
-Search for all DaisyUI references in the project:
+Run the discovery script:
+
+```bash
+elixir phx-remove-daisyui/scripts/discover_daisyui.exs [project_root]
+```
+
+Or manually search for all DaisyUI references:
 
 ```bash
 # Find vendor files
