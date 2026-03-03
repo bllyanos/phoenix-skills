@@ -1,0 +1,40 @@
+{
+  "skill_name": "phx-setup-pg",
+  "evals": [
+    {
+      "id": 1,
+      "name": "fresh-phoenix-project",
+      "prompt": "I just created a new Phoenix project with 'mix phx.new my_app' and need to set up the database. Can you help me get PostgreSQL running with Docker?",
+      "expected_output": "Docker compose file created with PostgreSQL 18 Alpine and pgAdmin4, .env file with credentials, config/dev.exs updated to use environment variables, containers started successfully",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "existing-docker-compose-add-postgres",
+      "prompt": "My project has a docker-compose.yml with a Redis container but no PostgreSQL. Can you add the database setup?",
+      "expected_output": "Existing docker-compose.yml updated with PostgreSQL 18 and pgAdmin services, preserves existing Redis service, credentials synchronized",
+      "files": ["docker-compose.yml"]
+    },
+    {
+      "id": 3,
+      "name": "audit-mismatched-configs",
+      "prompt": "I'm getting database connection errors. Can you check if my Phoenix config matches my docker-compose setup?",
+      "expected_output": "Audit report identifying mismatches between config/dev.exs and docker-compose.yml, recommendations for fixing credential or hostname issues",
+      "files": ["config/dev.exs", "docker-compose.yml"]
+    },
+    {
+      "id": 4,
+      "name": "migrate-to-docker-postgres",
+      "prompt": "I've been using local PostgreSQL but want to switch to Docker. My config/dev.exs has username 'devuser' and database 'myapp_dev'. Can you set this up?",
+      "expected_output": "Docker compose configured with matching credentials, config updated or .env created with existing username/database name, data migration guidance provided",
+      "files": ["config/dev.exs"]
+    },
+    {
+      "id": 5,
+      "name": "port-conflict-handling",
+      "prompt": "I already have PostgreSQL running on port 5432 locally. Can you set up Docker PostgreSQL on a different port?",
+      "expected_output": "Docker compose configured with alternative port (e.g., 5433), config/dev.exs updated with correct port, no conflicts with existing installation",
+      "files": ["config/dev.exs"]
+    }
+  ]
+}

@@ -11,6 +11,20 @@
       "source": "./",
       "strict": false,
       "skills": ["./phx-remove-daisyui"]
+    },
+    {
+      "name": "phx-create-live-resource",
+      "description": "Generate complete CRUD Phoenix LiveView resources with Ecto and associations",
+      "source": "./",
+      "strict": false,
+      "skills": ["./phx-create-live-resource"]
+    },
+    {
+      "name": "phx-setup-pg",
+      "description": "Set up PostgreSQL 18 Alpine and pgAdmin4 Docker containers for Phoenix development",
+      "source": "./",
+      "strict": false,
+      "skills": ["./phx-setup-pg"]
     }
   ]
 }
