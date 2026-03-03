@@ -1,0 +1,16 @@
+{
+  "name": "phoenix-skills",
+  "metadata": {
+    "description": "Agent Skills for Phoenix Framework development workflows",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "phx-remove-daisyui",
+      "description": "Remove DaisyUI from Phoenix projects while keeping Tailwind CSS",
+      "source": "./",
+      "strict": false,
+      "skills": ["./phx-remove-daisyui"]
+    }
+  ]
+}
